@@ -1,0 +1,57 @@
+/* Center full-screen */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card container */
+.light-container {
+  width: 320px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Background changes */
+.light-container.off {
+  background: #f7f7f7;
+  color: #333;
+}
+
+.light-container.on {
+  background: #01080a;
+  color: #f0e8e8;
+}
+
+/* Light status text */
+.light-status {
+  font-size: 1.5rem;
+  margin: 20px 0;
+}
+
+/* Button */
+.toggle-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.toggle-btn:hover {
+  opacity: 0.85;
+}
